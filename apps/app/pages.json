@@ -1,0 +1,115 @@
+{
+
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^u--(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^up-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^u-([^-].*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue"
+		}
+	},
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/teacherHomePage/teacherHomePage",
+			"style": {
+				"navigationBarTitleText": "",
+				  "navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/studentPage/studentPage",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		
+		
+		
+		{
+			"path": "pages/coursesTable/coursesTable",
+			"style": {
+				"navigationBarTitleText": "",
+				  "navigationStyle": "custom"
+			}
+		},
+
+		
+
+		{
+			"path": "pages/selectPage/selectPage",
+			"style": {
+				"navigationBarTitleText": "选择学期及校区"
+			}
+		},
+		{
+			"path": "pages/teacherLeavingPage/teacherLeaving",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+
+
+		{
+			"path": "pages/selectClassroom/selectClassroom",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+
+		{
+			"path": "pages/selectTime/selectTime",
+			"style": {
+				"navigationBarTitleText": "偏好时间"
+			}
+		},
+		{
+			"path": "pages/commentPage/commentPage",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/selectCourse/selectCourse",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		},
+
+		{
+			"path": "pages/feedBack/feedBack",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationStyle": "custom"
+			}
+		}
+
+		,
+		{
+			"path": "pages/messageDetail/messageDetail",
+			"style": {
+				"navigationBarTitleText": "消息详情",
+				"navigationStyle": "custom"
+			}
+		}
+
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}
